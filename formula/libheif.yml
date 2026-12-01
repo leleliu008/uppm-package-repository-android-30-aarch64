@@ -1,5 +1,5 @@
 summary: ISO/IEC 23008-12:2017 HEIF file format decoder and encoder
 webpage: https://www.libde265.org/
-version: 1.18.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2025.01.23/libheif-1.18.2-android-30-arm64-v8a.release.tar.xz
-bin-sha: 5dae47f39fce5cc2ed7b492b3d3d078c7b6c7b89a3e6a95cabbbd8926ac91fac
+version: 1.23.7
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/libheif-1.23.7-android-30-arm64-v8a.release.tar.xz
+bin-sha: d098a6f3fa899007233f0a737259e4ca0ce4194ae8f5e879332b71e113ad1d56

@@ -1,0 +1,5 @@
+summary: A command-line utility for producing 2D and 3D plots
+webpage: http://www.gnuplot.info/
+version: 6.0.6
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/gnuplot-6.0.6-android-30-arm64-v8a.release.tar.xz
+bin-sha: a9bc0014652ae5626a9eefa68106027aa1bc96e16f48c165e09862704bcc506f

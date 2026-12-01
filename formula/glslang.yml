@@ -1,5 +1,5 @@
 summary: OpenGL and OpenGL ES reference compiler for shading languages
 webpage: https://www.khronos.org/opengles/sdk/tools/Reference-Compiler/
-version: 14.2.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2025.01.23/glslang-14.2.0-android-30-arm64-v8a.release.tar.xz
-bin-sha: af99074439761f80514541a2aa419f6c3e432aa5043cc5f4371c933318a671f3
+version: 16.6.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/glslang-16.6.0-android-30-arm64-v8a.release.tar.xz
+bin-sha: 15c0c5331acd2fed4f71da6684adb2da21dc29ab0a6b1367c5b5e45bd117ecb8

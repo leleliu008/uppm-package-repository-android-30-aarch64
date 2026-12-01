@@ -1,5 +1,5 @@
-summary: A command-line tool to get your currently running system information
-webpage: https://github.com/leleliu008/C-examples
-version: 2025.01.23
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2025.01.23/sysinfo-2025.01.23-android-30-arm64-v8a.release.tar.xz
-bin-sha: c6eb1af4611faefae1cb06be4cd97a19b1c7099299c64458362bc0f759e95cf3
+summary: A command-line tool to show your currently running system information
+webpage: https://github.com/leleliu008/sysinfo
+version: 2026.11.16
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/sysinfo-2026.11.16-android-30-arm64-v8a.release.tar.xz
+bin-sha: 139b20e4b66d5796de7fe659c1e612963286864f29033eb30aba34c3e99f7a20

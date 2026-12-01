@@ -1,0 +1,5 @@
+summary: Git for Data
+webpage: https://github.com/dolthub/dolt
+version: 2.7.3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/dolt-2.7.3-android-30-arm64-v8a.release.tar.xz
+bin-sha: 3f0c29fea2412c4bd721556f6881726274b06d9ff14022f11b8329d36932e1df

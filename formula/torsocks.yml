@@ -1,0 +1,5 @@
+summary: Use SOCKS-friendly applications with Tor
+webpage: https://deb.debian.org/
+version: 2.5.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/torsocks-2.5.0-android-30-arm64-v8a.release.tar.xz
+bin-sha: 80454a62e63953f8ddaac348d2d3f9c4aa42cd5bcd2e926cb48f29c340158a81

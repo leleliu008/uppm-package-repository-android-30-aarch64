@@ -1,5 +1,5 @@
 summary: A fast, efficient and secure backup program
 webpage: https://restic.github.io/
-version: 0.16.4
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2025.01.23/restic-0.16.4-android-30-arm64-v8a.release.tar.xz
-bin-sha: d17618e22b677489b1107662e41f9e99a3049604a225b5c832e833869a79e1ce
+version: 0.19.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/restic-0.19.1-android-30-arm64-v8a.release.tar.xz
+bin-sha: 8a6e6cdc291c1debf9a648762d0ba7c06e3ca2b07de43010b6d20944c1994273

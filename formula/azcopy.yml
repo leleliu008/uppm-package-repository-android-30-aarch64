@@ -1,5 +1,5 @@
 summary: Azure Storage data transfer utility
 webpage: https://github.com/Azure/azure-storage-azcopy
-version: 10.25.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2025.01.23/azcopy-10.25.1-android-30-arm64-v8a.release.tar.xz
-bin-sha: 30f6a35c8d75aa5768138ee0cf1150a6b88d7a73e2b40e1f378f91f384d07133
+version: 10.34.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/azcopy-10.34.1-android-30-arm64-v8a.release.tar.xz
+bin-sha: 1d00068486e9d9fbfaef16ce70328fd97bcf0443781da8ad416342d1bd945aa0

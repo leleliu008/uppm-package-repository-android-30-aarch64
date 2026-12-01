@@ -1,5 +1,5 @@
 summary: Cross-platform, multi-format archive utility
 webpage: https://github.com/mholt/archiver
 version: 3.5.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2025.01.23/archiver-3.5.1-android-30-arm64-v8a.release.tar.xz
-bin-sha: 271d9beb66d4a2571d8db9ced5081bfb88bff039f33074dfd42d5ada19090807
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/archiver-3.5.1-android-30-arm64-v8a.release.tar.xz
+bin-sha: 9a90d232874862dfbfa29f37fd740298e2ddfbd34c2cda4aa530d406ff5910f8

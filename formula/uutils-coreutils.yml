@@ -1,0 +1,5 @@
+summary: rust implementation of the GNU coreutils
+webpage: https://uutils.github.io/coreutils/
+version: 0.12.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/uutils-coreutils-0.12.0-android-30-arm64-v8a.release.tar.xz
+bin-sha: deeec8ba4067403cddf9c9c67ecb759d51a3089540ae7749bd2445d11e8c5281

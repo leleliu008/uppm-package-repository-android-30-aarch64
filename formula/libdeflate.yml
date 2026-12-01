@@ -1,5 +1,5 @@
 summary: Heavily optimized DEFLATE/zlib/gzip compression and decompression
 webpage: https://github.com/ebiggers/libdeflate
-version: 1.20
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2025.01.23/libdeflate-1.20-android-30-arm64-v8a.release.tar.xz
-bin-sha: 27bee0d647ec6d705a03a0308bf688f2ec1b0eeeb7b84bba6d818c34904bcc57
+version: 1.26
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/libdeflate-1.26-android-30-arm64-v8a.release.tar.xz
+bin-sha: 44dc3e9d4cbc7a406e1fbf54f2641a1acfe9ba69d03d6eb22dd0351789e129dc

@@ -1,0 +1,5 @@
+summary: library for laying out and rendering of text, with an emphasis on internationalization
+webpage: https://www.pango.org/
+version: 1.58.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/libpango-1.58.2-android-30-arm64-v8a.release.tar.xz
+bin-sha: 8871f7e136bd32a6f07f20a0f152fd27db4720aa1effe89ccd6a1cf79d76972f

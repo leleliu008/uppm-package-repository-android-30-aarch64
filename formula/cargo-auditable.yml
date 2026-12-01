@@ -1,0 +1,5 @@
+summary: Make production Rust binaries auditable
+webpage: https://github.com/rust-secure-code/cargo-auditable
+version: 0.7.7
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/cargo-auditable-0.7.7-android-30-arm64-v8a.release.tar.xz
+bin-sha: 7a3f0f0adb24b7b08d15a3b8984f44788c3cc791d21ff5d89e8eedefb9c572ef

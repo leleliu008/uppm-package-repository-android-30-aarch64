@@ -1,0 +1,5 @@
+summary: HTTP load generator, inspired by rakyll/hey with tui animation
+webpage: https://github.com/hatoo/oha
+version: 1.16.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/oha-1.16.0-android-30-arm64-v8a.release.tar.xz
+bin-sha: cef0bfbcbff93c792ca3b70ffb9689b9d1ff17c134e0e8d944467ad0b1785bea

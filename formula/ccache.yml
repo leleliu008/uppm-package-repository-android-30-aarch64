@@ -1,5 +1,5 @@
-summary: Object-file caching compiler wrapper
+summary: A compiler wrapper to speed up recompilation by caching previous compilations and detecting when the same compilation is being done again
 webpage: https://ccache.dev
-version: 4.10.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2025.01.23/ccache-4.10.2-android-30-arm64-v8a.release.tar.xz
-bin-sha: 042d60cafd7ce73c6ff0a048c9f57f682eaa1c5c62bc8c22306e4a11b84f0bed
+version: 4.14.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/ccache-4.14.2-android-30-arm64-v8a.release.tar.xz
+bin-sha: 67cce70cd88c34e5d4ec2f44ad02bcf4c9765ce15e9e068db055ed8da9b598ed

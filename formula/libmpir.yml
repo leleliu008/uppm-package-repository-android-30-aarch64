@@ -1,5 +1,5 @@
 summary: Multiple Precision Integers and Rationals (fork of GMP)
 webpage: https://github.com/wbhart/mpir
 version: 3.0.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2025.01.23/libmpir-3.0.0-android-30-arm64-v8a.release.tar.xz
-bin-sha: b3eaa92e7af41aa20f81ed3c1c41934609fef92872597c8a1263166957319648
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/libmpir-3.0.0-android-30-arm64-v8a.release.tar.xz
+bin-sha: 748c3edf47e8fbdf48ed9fe3d22f11c116d181133ca427798462648b847bb0ee
