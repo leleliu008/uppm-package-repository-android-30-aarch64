@@ -1,5 +1,5 @@
 summary: Pager program similar to more
 webpage: http://www.greenwoodsoftware.com/less/index.html
 version: 710
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/less-710-android-30-arm64-v8a.release.tar.xz
-bin-sha: b7bfb11f099bb5f89e1947e9cd344dd1fbebc3dbb53231f70241f9acd8ee1aa6
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/less-710-android-30-arm64-v8a.release.tar.xz
+bin-sha: 42eb128e51e892fc997309e02df73299ba81cd252acd4a4bf79877450f469e2c

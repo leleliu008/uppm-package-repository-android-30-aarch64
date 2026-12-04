@@ -1,5 +1,5 @@
 summary: C++ implementation of a fast hash map and hash set
 webpage: https://github.com/Tessil/robin-map
 version: 1.4.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/robin-map-1.4.1-android-aarch64.release.tar.xz
-bin-sha: b675418be894794167dab26f62e232e8c77d51c2e3ca561e558d10eb731aa27b
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/robin-map-1.4.1-android-aarch64.release.tar.xz
+bin-sha: ba31709706e1d90b77947930d79e33dff15952a6ea18c0894bc158c8954f5025

@@ -1,5 +1,5 @@
 summary: A set of autoconf macros used to build other xorg packages
 webpage: https://xorg.freedesktop.org/
 version: 1.20.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/util-macros-1.20.2-android-aarch64.release.tar.xz
-bin-sha: 8795cadc23051cc76b5c5e80d43d79d4d867383d6f16d36b4b1dbe9da4028a69
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/util-macros-1.20.2-android-aarch64.release.tar.xz
+bin-sha: 83eba2f592a30140144145f2006f3880494ece247bbc221c3ffadcbc81acb25d

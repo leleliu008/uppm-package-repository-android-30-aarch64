@@ -1,5 +1,5 @@
 summary: New way to see and navigate directory trees
 webpage: https://dystroy.org/broot/
 version: 1.62.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/broot-1.62.0-android-30-arm64-v8a.release.tar.xz
-bin-sha: 6ad84ebd14e343f51d5639d7b20e44dda30a05f7f894fc1f333d4d6a3eb3af62
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/broot-1.62.0-android-30-arm64-v8a.release.tar.xz
+bin-sha: 94b16c3a322650435c6616df8d7e3e6436295a716e15217a8793bbccb2a05ee4

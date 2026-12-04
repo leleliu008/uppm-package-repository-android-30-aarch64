@@ -1,5 +1,5 @@
 summary: QUIC library written in C
 webpage: https://github.com/ngtcp2/ngtcp2
 version: 1.26.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/libngtcp2-1.26.0-android-30-arm64-v8a.release.tar.xz
-bin-sha: b78214ef550b65462c5955b8755b4708af3dcdd76e61239565c91639c9e4f46b
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/libngtcp2-1.26.0-android-30-arm64-v8a.release.tar.xz
+bin-sha: fcc2ad471783b0a4051a225854b8ba0b24551e3d11394cd0a35d4454c17ef1f3

@@ -1,5 +1,5 @@
 summary: A command-line tool for benchmarking
 webpage: https://github.com/sharkdp/hyperfine
 version: 2.0.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/hyperfine-2.0.0-android-30-arm64-v8a.release.tar.xz
-bin-sha: 5455dcbcff113aaf905d584b9f51b1f5eeb972a49a72d4e11811709e49dc9df5
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/hyperfine-2.0.0-android-30-arm64-v8a.release.tar.xz
+bin-sha: c75af52f5613928cf0703133e429a89a363e13dcd01f462956d26ee7cf3b189e

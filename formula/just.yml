@@ -1,5 +1,5 @@
 summary: A handy way to save and run project-specific commands
 webpage: https://github.com/casey/just
 version: 1.59.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/just-1.59.0-android-30-arm64-v8a.release.tar.xz
-bin-sha: 00995fb34563450d13b2ce1f51dcd0a85820076f61ed972a8f7787856e956e5d
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/just-1.59.0-android-30-arm64-v8a.release.tar.xz
+bin-sha: 41ba92d6d989c40407999d7b6fdd2a2cd24913feebf436737c6b693451f2b7e8

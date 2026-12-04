@@ -1,5 +1,5 @@
 summary: An extremely fast JavaScript bundler and minifier
 webpage: https://esbuild.github.io
 version: 0.28.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/esbuild-0.28.2-android-30-arm64-v8a.release.tar.xz
-bin-sha: ac7094d1e38ca3035af53cc6f13d0f5e697f6858efca4192173ed5931f64e0e0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/esbuild-0.28.2-android-30-arm64-v8a.release.tar.xz
+bin-sha: 050fe7a59588253fc18cb2988686eab11dfbd3875ebb6f6e2fb7baf0cb0cb270

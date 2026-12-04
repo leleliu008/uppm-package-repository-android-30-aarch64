@@ -1,5 +1,5 @@
 summary: A beautiful and reliable code formatter for Typst
 webpage: https://enter-tainer.github.io/typstyle/
-version: 0.15.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/typstyle-0.15.2-android-30-arm64-v8a.release.tar.xz
-bin-sha: c6c76b13b2b3ad791552594f3b4ec31470ccbcbae14bd7c7fc11723ec3667ec7
+version: 0.15.3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/typstyle-0.15.3-android-30-arm64-v8a.release.tar.xz
+bin-sha: 9ef22f09faad4439a3cbdca780316fa21868af7dcda5c72abcac1ae8304c3cd8

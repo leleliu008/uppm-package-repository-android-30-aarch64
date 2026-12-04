@@ -1,5 +1,5 @@
 summary: Go cross compile tool
 webpage: https://github.com/mitchellh/gox
 version: 1.0.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/gox-1.0.1-android-30-arm64-v8a.release.tar.xz
-bin-sha: 58f7c509cc1c570c8c2108196037ef8adf2106da443d660d6deb6f188648b332
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/gox-1.0.1-android-30-arm64-v8a.release.tar.xz
+bin-sha: a966c57b87448ce665c853a54524c25a2bbaada7d352a017b35a114f24a2d34d

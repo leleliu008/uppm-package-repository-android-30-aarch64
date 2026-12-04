@@ -1,5 +1,5 @@
 summary: Optimized BLAS library
 webpage: https://www.openblas.net
 version: 0.3.34
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/libopenblas-0.3.34-android-30-arm64-v8a.release.tar.xz
-bin-sha: 6abbb7a267ef6d7b6f0e28302736eac16763e007855443ef00e72d8ffc03b61b
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/libopenblas-0.3.34-android-30-arm64-v8a.release.tar.xz
+bin-sha: 34578eefef044fb1fe2eb48895911a11c9e23bf5e9d28f061412ae77ca6306a9

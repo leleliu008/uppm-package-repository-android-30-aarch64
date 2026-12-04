@@ -1,5 +1,5 @@
 summary: A standalone library to implement glibc obstack
 webpage: https://github.com/void-linux/musl-obstack
 version: 1.2.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/libobstack-1.2.3-android-30-arm64-v8a.release.tar.xz
-bin-sha: a5b9f1216eb2a3f8095160f7d26ccc5614c51e1e6d2af9ca2a1344933408a434
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/libobstack-1.2.3-android-30-arm64-v8a.release.tar.xz
+bin-sha: 6212fca555970d601f77ea8023e9449ba2e83b0f22b4f2e4597d1b5c749039ea

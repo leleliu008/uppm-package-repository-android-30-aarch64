@@ -1,5 +1,5 @@
 summary: Vulkan Header files and API registry
 webpage: https://github.com/KhronosGroup/Vulkan-Headers
 version: 1.4.363.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/vulkan-headers-1.4.363.0-android-aarch64.release.tar.xz
-bin-sha: c0b195021d655828e0c170cd9bafef9f9637ae0811971d64586afcbc7c287ea1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/vulkan-headers-1.4.363.0-android-aarch64.release.tar.xz
+bin-sha: 8a2975898c28fbd2e44adaf38368843fe8f9ef778cf961d51c87d7d5946569d5

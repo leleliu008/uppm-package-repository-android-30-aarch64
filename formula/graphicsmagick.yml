@@ -1,5 +1,5 @@
 summary: Image processing tools collection
 webpage: http://www.graphicsmagick.org/
 version: 1.3.49
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/graphicsmagick-1.3.49-android-30-arm64-v8a.release.tar.xz
-bin-sha: 01c0323c861dee4d1a59a6f0b92b7e7556df6fde7a98e559c36354446a4905f4
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/graphicsmagick-1.3.49-android-30-arm64-v8a.release.tar.xz
+bin-sha: 50571160fcaf2b2e38e5b880960d4468c6aa0d01e301fba14ee91858bf4c03cb

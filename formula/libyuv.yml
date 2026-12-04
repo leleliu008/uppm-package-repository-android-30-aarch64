@@ -1,5 +1,5 @@
 summary: C library includes YUV conversion and scaling functionality
 webpage: https://chromium.googlesource.com/libyuv/libyuv
 version: 1788
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/libyuv-1788-android-30-arm64-v8a.release.tar.xz
-bin-sha: 2b14c3593ade4886d35adf4573a66afb52a52d6043546027305334b88c2a100d
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/libyuv-1788-android-30-arm64-v8a.release.tar.xz
+bin-sha: dadec52fdeccce2cc79611ab9e1d229ed0470579e863b1471c0ad230b8633bfa

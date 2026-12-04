@@ -1,5 +1,5 @@
 summary: Library for command-line editing
 webpage: https://www.gnu.org/software/readline
 version: 8.3.6
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/libreadline-8.3.6-android-30-arm64-v8a.release.tar.xz
-bin-sha: 457acb60da89f1c6d92d5a2c69dc869a78270fda46f50da3a83c62d5dfbca421
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/libreadline-8.3.6-android-30-arm64-v8a.release.tar.xz
+bin-sha: 60dc04f4a46b9001ac69022b73527fa17395cb6ac1aefbc29ba3dfa26c5b80cd

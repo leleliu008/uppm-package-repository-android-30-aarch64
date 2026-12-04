@@ -1,5 +1,5 @@
 summary: Rust task runner and build tool
 webpage: https://github.com/sagiegurari/cargo-make
 version: 0.37.24
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/cargo-make-0.37.24-android-30-arm64-v8a.release.tar.xz
-bin-sha: 811c9748dc30fce4752b64de74dff38dbbd31194aca0ef4daf0e32f628487e5b
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/cargo-make-0.37.24-android-30-arm64-v8a.release.tar.xz
+bin-sha: a19be7e281c863e49985d46d758d10e434dea5cfaa4470f7f5e1822d005bcaf2

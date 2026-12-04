@@ -1,5 +1,5 @@
 summary: A small utility to modify ELF files
 webpage: https://github.com/NixOS/patchelf
 version: 0.19.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/patchelf-0.19.3-android-30-arm64-v8a.release.tar.xz
-bin-sha: 8e03346a08456b53404c315b57516c55cc054a671c1edd4e0ba4dd9b470555a2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/patchelf-0.19.3-android-30-arm64-v8a.release.tar.xz
+bin-sha: 65c3602caa4abe00fcb69459a7e524ba99bf1a9bbc1b4f773614b60660c0b926

@@ -1,5 +1,5 @@
 summary: Audio time stretcher tool and library
 webpage: https://breakfastquay.com/rubberband/
 version: 4.0.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/librubberband-4.0.0-android-30-arm64-v8a.release.tar.xz
-bin-sha: e7c7b739c6c4c37c6c3f2989c238cf9593ee58927a1c482c7af0ca70962f4f39
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/librubberband-4.0.0-android-30-arm64-v8a.release.tar.xz
+bin-sha: 0cd84ea9c25eeae6f7073bafc0efa0bc975e61329b64e560e1851969a579e9cc

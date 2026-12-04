@@ -1,5 +1,5 @@
 summary: A large number of hash algorithms
 webpage: https://mhash.sourceforge.net/
 version: 0.9.9.9
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/libmhash-0.9.9.9-android-30-arm64-v8a.release.tar.xz
-bin-sha: d68093fcd1c6232059d2c11add51da1f842af8637e80611553c7b325dd0de1ea
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/libmhash-0.9.9.9-android-30-arm64-v8a.release.tar.xz
+bin-sha: 88b3aa7da5fea68e19813e458b55bc65b61c755ef7ef4b76dc5cd3c42efcbe6d

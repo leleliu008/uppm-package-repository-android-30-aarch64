@@ -1,5 +1,5 @@
 summary: An extraordinarily fast, memory-efficient, memory-mapped, key-value database
 webpage: https://symas.com/lmdb
 version: 1.0.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/liblmdb-1.0.3-android-30-arm64-v8a.release.tar.xz
-bin-sha: 1e04838e301a10dace15bb983645437324ecb4faa19b31700e2995fa08b30b4d
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/liblmdb-1.0.3-android-30-arm64-v8a.release.tar.xz
+bin-sha: af42d5dbfa9b318c29ba5563e4aa96bed6ab816f9531979babdb7e945ead0744

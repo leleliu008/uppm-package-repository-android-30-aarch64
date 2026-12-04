@@ -1,5 +1,5 @@
 summary: A reliable, high-performance, thread-safe, flexible, clear-model logging library written in pure C
 webpage: https://github.com/HardySimpson/zlog
 version: 1.2.20
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/libzlog-1.2.20-android-30-arm64-v8a.release.tar.xz
-bin-sha: a384887fb54129b6b1d220567581c0cb48d4c9675195f43b57b04adabaf06444
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/libzlog-1.2.20-android-30-arm64-v8a.release.tar.xz
+bin-sha: 6fc358fa76ddcac354dc189e6d33944bceb45eb10cc138ec9732fcbe45cb85cf

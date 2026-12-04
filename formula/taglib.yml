@@ -1,5 +1,5 @@
 summary: A library for reading and editing the metadata of several popular audio formats
 webpage: https://taglib.org/
 version: 2.3.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/taglib-2.3.2-android-30-arm64-v8a.release.tar.xz
-bin-sha: 2f39560357e84d7e190ace9dc2dd7795c692da72df705fb78c3dbae56c735adf
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/taglib-2.3.2-android-30-arm64-v8a.release.tar.xz
+bin-sha: c3c6f879d8d15f3fae0040790f8671d2fdffda76126ce793ba3ceb151eb1f0ad

@@ -1,5 +1,5 @@
 summary: Generate a CUE sheet from a CD
 webpage: https://packages.debian.org/sid/mkcue
 version: 1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/mkcue-1-android-30-arm64-v8a.release.tar.xz
-bin-sha: ca6862db20146f02fae9b0d457c199b5841628878bbf367eb121a7217d750d29
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/mkcue-1-android-30-arm64-v8a.release.tar.xz
+bin-sha: 176774fb6258e109075f986a56abe3ca91286f9dd4e32e4daa751d160590bc46

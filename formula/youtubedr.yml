@@ -1,5 +1,5 @@
 summary: A command-line tool to download videos from youtube.com
 webpage: https://github.com/kkdai/youtube
 version: 2.10.8
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/youtubedr-2.10.8-android-30-arm64-v8a.release.tar.xz
-bin-sha: ca8bc6d28177cd40b3f2ed2175fd691ba0aeb31807e89d40b74da268189ce48a
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/youtubedr-2.10.8-android-30-arm64-v8a.release.tar.xz
+bin-sha: 2e29f8d6780e04c02ef5aa3be34b5c873aae852404c459e1bfa843f8eb1caf61

@@ -1,5 +1,5 @@
 summary: An implementation of jq in pure golang
 webpage: https://github.com/itchyny/gojq
 version: 0.12.20
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/gojq-0.12.20-android-30-arm64-v8a.release.tar.xz
-bin-sha: 25cac28c1e2cf971a10512566d1f63528c161f90bf2e99e6bbce6fc112b9efbd
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/gojq-0.12.20-android-30-arm64-v8a.release.tar.xz
+bin-sha: 57a5f73998464b60f07e45c0fbc158bb20c05bb8149ea96241277908fb3e3b57

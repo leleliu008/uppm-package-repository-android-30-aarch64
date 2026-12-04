@@ -1,5 +1,5 @@
 summary: C++ Common Libraries
 webpage: https://abseil.io
 version: 20260817.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/abseil-20260817.0-android-30-arm64-v8a.release.tar.xz
-bin-sha: 625f2196163e7733e24937d71b8650988bd00819022828f8183bad6395f700fc
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/abseil-20260817.0-android-30-arm64-v8a.release.tar.xz
+bin-sha: 1b717810e46e0c430e284cc554c91d810912f4c0c1c3c915608f091caf66c39f

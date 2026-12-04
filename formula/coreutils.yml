@@ -1,5 +1,5 @@
 summary: GNU File, Shell, and Text utilities
 webpage: https://www.gnu.org/software/coreutils
 version: 9.12
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/coreutils-9.12-android-30-arm64-v8a.release.tar.xz
-bin-sha: df598557c46663d40e79fa866b26fcbf9a016ca2dcd8da2a3fd54b1dbcf7b290
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/coreutils-9.12-android-30-arm64-v8a.release.tar.xz
+bin-sha: 13231e259b12884389f27de214398f2d4c7a9cb6e40b717cc987c8a1e0f9b3bd

@@ -1,5 +1,5 @@
 summary: API for decoding and seeking in .opus files
 webpage: https://www.opus-codec.org/
 version: 0.12
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/libopusfile-0.12-android-30-arm64-v8a.release.tar.xz
-bin-sha: c21f1abf145fb186a67cd132381b7f9430f9a97c63c7404cd4fecb22a9e73d03
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/libopusfile-0.12-android-30-arm64-v8a.release.tar.xz
+bin-sha: 05e9fa72ee5d2b8b0feda8fa97c06b4f19e837952f103026b1a7fbdbaf33ea31

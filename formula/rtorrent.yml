@@ -1,5 +1,5 @@
 summary: Ncurses BitTorrent client based on libtorrent-rakshasa
 webpage: https://github.com/rakshasa/rtorrent
-version: 0.16.28
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/rtorrent-0.16.28-android-30-arm64-v8a.release.tar.xz
-bin-sha: ebb132f9ee2f64886fbd79a5de4eac07d3ac03cf07ad612290b2147bd94762ec
+version: 0.16.29
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/rtorrent-0.16.29-android-30-arm64-v8a.release.tar.xz
+bin-sha: e66b4c83ff67537fb8c807196387c890add263f4caaf87a8552d9f6d7fe3b6a6

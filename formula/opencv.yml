@@ -1,5 +1,5 @@
 summary: Open source computer vision library
 webpage: https://opencv.org/
 version: 5.1.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/opencv-5.1.0-android-30-arm64-v8a.release.tar.xz
-bin-sha: 6b6bf1add1da4e6cd5adfe35a0aeba005347a35bcda6eb517b97cfc8dcaf7a89
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/opencv-5.1.0-android-30-arm64-v8a.release.tar.xz
+bin-sha: 2bb39486743ef260fcc9917c475e39c330e79c21fb8d701a717e67b65cd19ddf

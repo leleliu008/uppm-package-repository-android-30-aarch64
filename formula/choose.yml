@@ -1,5 +1,5 @@
 summary: Human-friendly and fast alternative to cut and (sometimes) awk
 webpage: https://github.com/theryangeary/choose
 version: 1.3.7
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/choose-1.3.7-android-30-arm64-v8a.release.tar.xz
-bin-sha: 14b94f4630c5840fb6659c77a374dd666b47a721e0d0f6c9d31d34a0b858863f
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/choose-1.3.7-android-30-arm64-v8a.release.tar.xz
+bin-sha: d354c435584e897b7bfa489327d87c478cb0c97640ba1c3e176875ec1610bebe

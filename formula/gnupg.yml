@@ -1,5 +1,5 @@
 summary: GNU Pretty Good Privacy (PGP) package
 webpage: https://www.gnupg.org/
 version: 2.5.24
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/gnupg-2.5.24-android-30-arm64-v8a.release.tar.xz
-bin-sha: a565d8033edd2d8fafb75d84e784be5710430c36a5c514f8e0db1f60ec00dd73
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/gnupg-2.5.24-android-30-arm64-v8a.release.tar.xz
+bin-sha: 8d46fd2a6612d83cdb3d50992b93b6521d1cd25cddedd2237749e44d73ae07fa

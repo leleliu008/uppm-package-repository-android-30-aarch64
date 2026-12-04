@@ -1,5 +1,5 @@
 summary: Simplified-traditional Chinese conversion tool
 webpage: https://github.com/BYVoid/OpenCC
 version: 1.2.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.01.1/libopencc-1.2.0-android-30-arm64-v8a.release.tar.xz
-bin-sha: 82a0a9e925de5a35c8ce1c6cb4d1abd3c19b467a6665f48add077c5cc4d8d2a7
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/libopencc-1.2.0-android-30-arm64-v8a.release.tar.xz
+bin-sha: 3b67bf851bb2d3b5cd1db18b0dd45d94c1e15d607b8754371e6fa2671a35da5d
