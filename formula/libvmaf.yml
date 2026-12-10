@@ -1,5 +1,5 @@
 summary: Perceptual video quality assessment based on multi-method fusion
 webpage: https://github.com/Netflix/vmaf
 version: 3.2.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/libvmaf-3.2.1-android-30-arm64-v8a.release.tar.xz
-bin-sha: 1c7436cd9c66121435778a577847b288213100088ea6544e62dd942492a2416b
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/libvmaf-3.2.1-android-30-arm64-v8a.release.tar.xz
+bin-sha: 8a2c23c26f43e54c5e0846647a8b9dea7830874903604ca3d9a5a820f1e1d9ed

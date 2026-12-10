@@ -1,5 +1,5 @@
 summary: A GitLab CLI tool bringing GitLab to your command line
 webpage: https://gitlab.com/gitlab-org/cli
-version: 1.134.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/glab-1.134.0-android-30-arm64-v8a.release.tar.xz
-bin-sha: e9772aeaf352179d3ca90fc4dc4c9ebf45f9ecdb2e43681ae364e1a1ccb4fb5a
+version: 1.136.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/glab-1.136.0-android-30-arm64-v8a.release.tar.xz
+bin-sha: be76f46b48103d4588593112a3aeb84c328a479958c52b31f4b50b3977e8f7be

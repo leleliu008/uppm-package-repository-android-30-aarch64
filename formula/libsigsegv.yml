@@ -1,5 +1,5 @@
 summary: A library for handling page faults in user mode
 webpage: https://www.gnu.org/software/libsigsegv
 version: 2.16
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/libsigsegv-2.16-android-30-arm64-v8a.release.tar.xz
-bin-sha: 0edb5e6965165447b7050527aa78414ad15ae8e84a520eb7b309b5e112c20254
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/libsigsegv-2.16-android-30-arm64-v8a.release.tar.xz
+bin-sha: 5285927aa2f3f53c3ea38429e1c14b177ec02861de79d737da8dd2db05777ae2

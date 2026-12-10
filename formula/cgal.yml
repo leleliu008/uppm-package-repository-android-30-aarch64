@@ -1,5 +1,5 @@
 summary: Computational Geometry Algorithms Library
 webpage: https://www.cgal.org/
 version: 6.2.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/cgal-6.2.1-android-aarch64.release.tar.xz
-bin-sha: d1cd357212eac4f7e093d4c6f1bb467f1597e5d479b1b49884ddc67fa2fb8377
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/cgal-6.2.1-android-aarch64.release.tar.xz
+bin-sha: a557bfebc54ee7ad09feb96e3ba82c7fd5b258b452afe4d1e645e28a3186862f

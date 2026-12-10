@@ -1,5 +1,5 @@
 summary: Thai language support library
 webpage: https://linux.thai.net/projects/libthai
 version: 0.1.30
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/libthai-0.1.30-android-30-arm64-v8a.release.tar.xz
-bin-sha: 51ec5e20ba56eab034e8fcf8e0fda04f195431bbd28978b44c5aa80b48990df5
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/libthai-0.1.30-android-30-arm64-v8a.release.tar.xz
+bin-sha: eb0a027901ebea84635089f35c7bf2977e88c482a49689722108ea12521f6410

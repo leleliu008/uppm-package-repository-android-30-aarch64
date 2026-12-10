@@ -1,5 +1,5 @@
 summary: returns a pointer to the first occurrence of the character c in the string s
 webpage: https://man7.org/linux/man-pages/man3/strchrnul.3.html
 version: 1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/libstrchrnul-1-android-30-arm64-v8a.release.tar.xz
-bin-sha: 1546ec6112ab25ee9d1bd2d559a40bc7792f0ff415e11a56e96c1906e5024aba
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/libstrchrnul-1-android-30-arm64-v8a.release.tar.xz
+bin-sha: 0e4bc0b9ab9b0e4e8c0aabec330aa0358167ff1e2b22e26456a127b00cbe00c2

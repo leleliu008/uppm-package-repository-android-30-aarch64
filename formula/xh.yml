@@ -1,5 +1,5 @@
 summary: A friendly and fast tool for sending HTTP requests
 webpage: https://github.com/ducaale/xh
 version: 0.26.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/xh-0.26.3-android-30-arm64-v8a.release.tar.xz
-bin-sha: 8acd77e27b0e2d60d1bca19cbdbbd4e56d4b24d00645ce5bc382754b95ae3a9b
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/xh-0.26.3-android-30-arm64-v8a.release.tar.xz
+bin-sha: 3b7cfe94dfa69dd4e6ff4ac721bb318fb54e76b135de9d6006612bda52b34c6d

@@ -1,5 +1,5 @@
 summary: C library for parsing and emitting YAML
 webpage: https://github.com/yaml/libyaml
 version: 0.2.7
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/libyaml-0.2.7-android-30-arm64-v8a.release.tar.xz
-bin-sha: 1cd9008fb126efca4bc51e77eefa712b1c0442ef2f1e67f738f2624444b670fb
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/libyaml-0.2.7-android-30-arm64-v8a.release.tar.xz
+bin-sha: 3f8b410f409f22be80507aaac4500a1ad9a5962218cc253239ebd511a59e7d1e

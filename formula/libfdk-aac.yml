@@ -1,5 +1,5 @@
 summary: Standalone library of the Fraunhofer FDK AAC code from Android
 webpage: https://sourceforge.net/projects/opencore-amr
 version: 2.0.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/libfdk-aac-2.0.3-android-30-arm64-v8a.release.tar.xz
-bin-sha: 3c6d256b8fc460be804a06c98df325c6a66551c0070387e4bb0ef43eec3c8866
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/libfdk-aac-2.0.3-android-30-arm64-v8a.release.tar.xz
+bin-sha: 2b355e9c5727546fd34eb9cd32464e0302e1289c90cea21ff34da98402f7e643

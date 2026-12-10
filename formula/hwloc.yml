@@ -1,5 +1,5 @@
 summary: Portable abstraction of the hierarchical topology of modern architectures
 webpage: https://www.open-mpi.org/projects/hwloc
 version: 2.16.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/hwloc-2.16.0-android-30-arm64-v8a.release.tar.xz
-bin-sha: 1b3947bb4184dc68a0357b2c8a3cae55da26c466f6e54ad1670511357e013413
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/hwloc-2.16.0-android-30-arm64-v8a.release.tar.xz
+bin-sha: 633fc1a727122b8ce851448362b538589bd7314edea8ef923bc596b9f165ee66

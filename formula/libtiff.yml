@@ -1,5 +1,5 @@
 summary: TIFF library
 webpage: https://libtiff.gitlab.io/libtiff
 version: 4.7.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/libtiff-4.7.2-android-30-arm64-v8a.release.tar.xz
-bin-sha: 61e396495a66a383c16c3237baab296f2da8aa9a24874c644d9076206c2d7d85
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/libtiff-4.7.2-android-30-arm64-v8a.release.tar.xz
+bin-sha: 02753fcd9b9e3e4ee0bd14ecab6a19a5b135f1a008895a97ac472f2641b0516f

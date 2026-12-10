@@ -1,5 +1,5 @@
 summary: Scaling, colorspace conversion, and dithering library
 webpage: https://github.com/sekrit-twc/zimg
 version: 3.0.6
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/libzimg-3.0.6-android-30-arm64-v8a.release.tar.xz
-bin-sha: 5aa22320067079204eab38f235d6d7839844025c3e8a7809bab333ee72a27c61
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/libzimg-3.0.6-android-30-arm64-v8a.release.tar.xz
+bin-sha: e2007656a696e572cc26116de50ddbc83ee3ebe1b756abf64066a0cf83fa438f

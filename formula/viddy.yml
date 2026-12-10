@@ -1,5 +1,5 @@
 summary: Modern watch command
 webpage: https://github.com/sachaos/viddy
 version: 1.3.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/viddy-1.3.1-android-30-arm64-v8a.release.tar.xz
-bin-sha: 9f3af4ff0f02cf459e8738e1dd9740ff9ffd638c7db017f4a29c199807033a98
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/viddy-1.3.1-android-30-arm64-v8a.release.tar.xz
+bin-sha: 791b589a574eeab66b915dd12d0b3db59ecce85290e39756a05a087cfde9b972

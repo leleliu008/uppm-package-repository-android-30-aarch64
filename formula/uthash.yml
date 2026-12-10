@@ -1,5 +1,5 @@
 summary: C macros for hash tables and more
 webpage: https://troydhanson.github.io/uthash/
 version: 2.4.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/uthash-2.4.0-android-aarch64.release.tar.xz
-bin-sha: 988fd75405dfd5230c24a1cc04b8977a7240e61fed8125beeb570da8ba0531b9
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/uthash-2.4.0-android-aarch64.release.tar.xz
+bin-sha: 0a379ffa98b78f7ac8e851b1eb367581501e3d6befa2aed97d29b9ccd28f15d9

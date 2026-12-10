@@ -1,5 +1,5 @@
 summary: A command line XML parsing tool
 webpage: https://github.com/ericchiang/xpup
-version: 2026.12.03
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/xpup-2026.12.03-android-30-arm64-v8a.release.tar.xz
-bin-sha: 882f3f6a108f1b61a30d23e5d8fe87cf752505d48912d1a3770dde4b76d64551
+version: 2026.12.08
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/xpup-2026.12.08-android-30-arm64-v8a.release.tar.xz
+bin-sha: 7f5bb4987052ad01a9bd37e5411d89ede12782685957e81f61ee9d61f7e7edd8

@@ -1,5 +1,5 @@
 summary: A massively parallel (multi-threaded) implementation of lzip, fully compatible with lzip 1.4 or newer
 webpage: https://www.nongnu.org/lzip/plzip.html
 version: 1.13
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/plzip-1.13-android-30-arm64-v8a.release.tar.xz
-bin-sha: c08e0eeb3ebc441c9a607837312195362bb4abdda6869b12ec9b50c20015dace
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/plzip-1.13-android-30-arm64-v8a.release.tar.xz
+bin-sha: 9fe91dee301f9a1cecb10957d7b0af5f68f477e7be6bafea25e90fc5ff6891df

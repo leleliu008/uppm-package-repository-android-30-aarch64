@@ -1,5 +1,5 @@
 summary: A file compressor
 webpage: https://www.lzop.org/
 version: 1.04
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/lzop-1.04-android-30-arm64-v8a.release.tar.xz
-bin-sha: 15c3e4dd13a822094a2d1e72aa20decced0b71df13d3b480f7c9ad20724f6b1d
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/lzop-1.04-android-30-arm64-v8a.release.tar.xz
+bin-sha: 6ce772bdbd0cb8c0b1119a2daecb73e30b1698fd35a4b5c4b3b75ec7a259f69b

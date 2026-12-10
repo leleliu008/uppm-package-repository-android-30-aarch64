@@ -1,5 +1,5 @@
 summary: Implementation of Telnet and SSH
 webpage: https://www.chiark.greenend.org.uk/~sgtatham/putty/
 version: 0.85
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/putty-0.85-android-30-arm64-v8a.release.tar.xz
-bin-sha: 83523c0a4c7ec1b11bcbf70ce1db543d83b36dc841d631ae639adee2984709f8
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/putty-0.85-android-30-arm64-v8a.release.tar.xz
+bin-sha: b823cc29d42c4e9079c743bce032285eca88848d3b81af9fd33ebba57b172acd

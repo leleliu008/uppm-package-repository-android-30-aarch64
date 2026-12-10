@@ -1,5 +1,5 @@
 summary: Base64 encoding/decoding library
 webpage: https://libb64.sourceforge.net/
 version: 1.2.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/libb64-1.2.1-android-30-arm64-v8a.release.tar.xz
-bin-sha: 0d280679c4b3a4274db35abdddba488451dc3be6341d2378e17470e4ec974b2a
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/libb64-1.2.1-android-30-arm64-v8a.release.tar.xz
+bin-sha: 3e44449f60baa7d82df135c6d12435cfdf7f912608a1f359ddf69b7eb41fb132

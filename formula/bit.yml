@@ -1,5 +1,5 @@
 summary: A modern Git CLI
 webpage: https://github.com/chriswalz/bit
 version: 1.1.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/bit-1.1.2-android-30-arm64-v8a.release.tar.xz
-bin-sha: a4533152b6b57356874d9f6c711ba06616d266da5656df88029960f2fccf901e
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/bit-1.1.2-android-30-arm64-v8a.release.tar.xz
+bin-sha: 2603ef277b61e223cde154646b726d2a69ee6b20882ac5545bbe48dcb476e39c

@@ -1,5 +1,5 @@
 summary: A small configuration file parser library written in C
 webpage: https://www.nongnu.org/confuse/manual/
 version: 3.4
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/libconfuse-3.4-android-30-arm64-v8a.release.tar.xz
-bin-sha: d733fdce98a87da87d13b1c9a2d2629e066b8ecfd2955a6f0bb9dc5aa00b78e3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/libconfuse-3.4-android-30-arm64-v8a.release.tar.xz
+bin-sha: f0605c7bf3e2e57c1004f90da65e415831dc210b4a529744c7800f82373b84f1

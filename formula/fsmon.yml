@@ -1,5 +1,5 @@
 summary: Filesystem monitor with fanotify and inotify backends
 webpage: https://github.com/nowsecure/fsmon
 version: 1.8.8
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/fsmon-1.8.8-android-30-arm64-v8a.release.tar.xz
-bin-sha: 5a95a203a4eae1a9ff7a44ff6360b2995f2aedd2783952ebe0e33acf19bdfe92
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/fsmon-1.8.8-android-30-arm64-v8a.release.tar.xz
+bin-sha: a5138e582cb126af98c99048c673f53e0cba9eae53d6a802905c8a06bf41bdb0

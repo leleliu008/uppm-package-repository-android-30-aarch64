@@ -1,5 +1,5 @@
 summary: A light and powerful web framework for C++
 webpage: https://oatpp.io/
 version: 1.3.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/oat++-1.3.1-android-30-arm64-v8a.release.tar.xz
-bin-sha: d9965425fc282b7c28fab68c0c5e28e08be0345fb7c28247a3a17ea4d7804054
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/oat++-1.3.1-android-30-arm64-v8a.release.tar.xz
+bin-sha: 33629a0519c04b8dbd09b9971fe5a8174b29e3e88987418424eac3997f268379

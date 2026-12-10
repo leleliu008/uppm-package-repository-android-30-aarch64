@@ -1,5 +1,5 @@
 summary: A command-line DNS client
 webpage: https://dns.lookup.dog/
 version: 0.1.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/dog-0.1.0-android-30-arm64-v8a.release.tar.xz
-bin-sha: 3bb7406040f464bbf4cf41c0eb91a8fbef052d310c7af2d334265cbb7c6572b9
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/dog-0.1.0-android-30-arm64-v8a.release.tar.xz
+bin-sha: 2a43b2551179f5c4620bde545f5a84057719f6c7df50e82c8d0f2a54551243c2

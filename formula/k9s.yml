@@ -1,5 +1,5 @@
 summary: Kubernetes CLI To Manage Your Clusters In Style!
 webpage: https://k9scli.io/
-version: 0.51.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/k9s-0.51.0-android-30-arm64-v8a.release.tar.xz
-bin-sha: e130a0db10e45fa9cb96578dcb4b14474786cb8eb30488a0fb0729ffd0b3f8f6
+version: 0.60.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/k9s-0.60.0-android-30-arm64-v8a.release.tar.xz
+bin-sha: b0c4ca340929a6e515105e2ae50c2c2198d336d0f36fb3a99583117350df284d

@@ -1,5 +1,5 @@
 summary: Fast, highly customisable system info script
 webpage: https://github.com/dylanaraps/neofetch
 version: 7.1.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/neofetch-7.1.0-android-aarch64.release.tar.xz
-bin-sha: ffb451cf0cadec168e39320265b9bb56053cd2867ffc941631e55a63d40563fa
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/neofetch-7.1.0-android-aarch64.release.tar.xz
+bin-sha: 1cbc03a50cc2345e6676c0698b6ce10473f2f7fa2d5f38d4a4239ff46daaf37e

@@ -1,5 +1,5 @@
 summary: An open source library to store and retrieve huge raster coverages
 webpage: https://www.gaia-gis.it/fossil/librasterlite/index
 version: 1.1.0.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/librasterlite2-1.1.0.1-android-30-arm64-v8a.release.tar.xz
-bin-sha: 5e34717f3cbbd15f6c830c4fb50ad22e08129c16e8162fd1539e6bb738809acc
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/librasterlite2-1.1.0.1-android-30-arm64-v8a.release.tar.xz
+bin-sha: e23825201e7580a40252145f3e5bf87dc6767024833016f701ae62ece952a169
