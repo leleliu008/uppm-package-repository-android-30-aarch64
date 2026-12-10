@@ -1,5 +1,5 @@
 summary: A portable package manager for Unix-like systems
 webpage: https://github.com/leleliu008/ppkg
 version: 0.1000.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/ppkg-0.1000.2-android-30-arm64-v8a.release.tar.xz
-bin-sha: f84e409cef74e8eb55ea0acab3379a3fface18c0cca7f49b704e46d5cf44b07f
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/ppkg-0.1000.2-android-30-arm64-v8a.release.tar.xz
+bin-sha: c23a18fe00c881e297671e65de1e7b923cd848e7c27592c97446608ffa684342

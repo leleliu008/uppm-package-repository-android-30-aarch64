@@ -1,5 +1,5 @@
 summary: Additional extensions to the XCB library
 webpage: https://xcb.freedesktop.org/
 version: 0.4.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/xcb-util-0.4.1-android-30-arm64-v8a.release.tar.xz
-bin-sha: 6e2317d0e7d8cf9ad19b6bcaf0055bdb76ab05061a65ec13918d281c81d87e33
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/xcb-util-0.4.1-android-30-arm64-v8a.release.tar.xz
+bin-sha: 9662b23ec9a90fc227c81497df01ada18de74ab6de9653969e2f0233e0822011

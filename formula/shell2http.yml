@@ -1,5 +1,5 @@
 summary: A HTTP server to execute shell commands
 webpage: https://github.com/msoap/shell2http
 version: 1.18.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/shell2http-1.18.0-android-30-arm64-v8a.release.tar.xz
-bin-sha: 9ec5f0d68933f9046898915577f7f225f611f5216a399e53e109d7b8574558ac
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/shell2http-1.18.0-android-30-arm64-v8a.release.tar.xz
+bin-sha: 932c5a024abcb206e7ef8d16e9c9e0dc687ad1bf51f83bfacdb6a05be50c7b06

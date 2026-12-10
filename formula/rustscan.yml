@@ -1,5 +1,5 @@
 summary: Modern Day Portscanner
 webpage: https://github.com/bee-san/RustScan
 version: 2.4.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/rustscan-2.4.1-android-30-arm64-v8a.release.tar.xz
-bin-sha: f9739bd20b3574142161c9262a59f773802491523070025975a173ccbc43661d
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/rustscan-2.4.1-android-30-arm64-v8a.release.tar.xz
+bin-sha: d6a6661ff466ba08994e5882624594bfa5828863ad08ef378ad9419b447a3bb0

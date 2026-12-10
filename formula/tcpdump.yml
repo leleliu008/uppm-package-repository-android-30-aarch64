@@ -1,5 +1,5 @@
 summary: A command-line tool to analyze packet(TCP/IP)
 webpage: https://www.tcpdump.org/
 version: 4.99.7
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/tcpdump-4.99.7-android-30-arm64-v8a.release.tar.xz
-bin-sha: d1f8ebcb956176a8e2c5f54499a946af034b1b0ff4dcff55344801885a85258d
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/tcpdump-4.99.7-android-30-arm64-v8a.release.tar.xz
+bin-sha: ccb4e99e833dff63d4fc5cdac8946e483271b01beb4885853318d57df93539ed

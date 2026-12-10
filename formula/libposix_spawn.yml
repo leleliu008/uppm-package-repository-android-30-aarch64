@@ -1,5 +1,5 @@
 summary: library to spawn a process
 webpage: https://pubs.opengroup.org/onlinepubs/9799919799/functions/posix_spawn.html
 version: 1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/libposix_spawn-1-android-30-arm64-v8a.release.tar.xz
-bin-sha: 08da02ee4172777700f75ccd50c8150717b2dc3ee4127dba2599d868d3b31f98
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/libposix_spawn-1-android-30-arm64-v8a.release.tar.xz
+bin-sha: e4b7ec15ef86adaa2bc25b2d85d9f375d5e479d9ba0688f92fc911c272c02499

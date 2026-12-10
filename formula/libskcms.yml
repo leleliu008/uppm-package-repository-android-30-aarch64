@@ -1,5 +1,5 @@
 summary: Skia Color Management System
 webpage: https://skia.googlesource.com/skcms
 version: 16
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/libskcms-16-android-30-arm64-v8a.release.tar.xz
-bin-sha: 15bbdd4935f0450859ae81b5b83eeab9dba6c81ba6035fff56cff6ac6a235864
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/libskcms-16-android-30-arm64-v8a.release.tar.xz
+bin-sha: ea89c87d85eb06d583a5fd9ae7d01714d047ff2e0b6b468fce9059cf1f413c66

@@ -1,5 +1,5 @@
 summary: Smart font renderer for non-Roman scripts
 webpage: https://graphite.sil.org
 version: 1.3.15
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/libgraphite2-1.3.15-android-30-arm64-v8a.release.tar.xz
-bin-sha: 5f5a6e6d0ffba17366bcbcb72e2756e5be1bd8c689c803001a870262c634c4a8
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/libgraphite2-1.3.15-android-30-arm64-v8a.release.tar.xz
+bin-sha: 086d3b43427433849b16ad6ec0256c6447dec3b707c89fe69bec17f2cd82c9d8

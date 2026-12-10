@@ -1,5 +1,5 @@
 summary: Key directory that maps social media identities to encryption keys
 webpage: https://keybase.io
 version: 6.6.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/keybase-6.6.3-android-30-arm64-v8a.release.tar.xz
-bin-sha: 7cad6155bc5798b9e926a89e996f03107dc2ee4ec4bb2892a0efeeecd7128d4c
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/keybase-6.6.3-android-30-arm64-v8a.release.tar.xz
+bin-sha: 429e31a7c31636cea58bfe5ebe222e21fd556f21accb37154d9493395b2e4c2a

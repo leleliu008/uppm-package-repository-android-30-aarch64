@@ -1,5 +1,5 @@
 summary: DNS query and resolution tool
 webpage: https://github.com/projectdiscovery/dnsx
 version: 1.3.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/dnsx-1.3.1-android-30-arm64-v8a.release.tar.xz
-bin-sha: 279337da4f3a68e812b6c4b3bf97f539c6aa6ab08d83cbcc5cb917ca753659e9
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/dnsx-1.3.1-android-30-arm64-v8a.release.tar.xz
+bin-sha: 33469b99ecf3078ae32436d1f2151e4d106e243bf52429fdcb3afd4f523c4b41

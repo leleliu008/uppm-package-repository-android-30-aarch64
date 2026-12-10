@@ -1,5 +1,5 @@
 summary: container runtimes on macOS (and Linux) with minimal setup
 webpage: https://github.com/abiosoft/colima
 version: 0.10.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/colima-0.10.3-android-30-arm64-v8a.release.tar.xz
-bin-sha: e52c5994f147634c56987d65c8aea32f36d5a5f0cd441e3788fc260fbfdd4488
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/colima-0.10.3-android-30-arm64-v8a.release.tar.xz
+bin-sha: 7ab01912c768d5c25eb560187c53464ca2d4d1d9453f443304ca811779c63493

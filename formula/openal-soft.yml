@@ -1,5 +1,5 @@
 summary: Implementation of the OpenAL 3D audio API
 webpage: https://openal-soft.org/
-version: 1.23.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/openal-soft-1.23.1-android-30-arm64-v8a.release.tar.xz
-bin-sha: 87b5005434219eb840f1dbd422fc51edc344168f6313face71b262b6ecea2675
+version: 1.25.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/openal-soft-1.25.2-android-30-arm64-v8a.release.tar.xz
+bin-sha: 6f330e539dbb74f515d1a43e48ad22a88a780db0f31239f1313fbd3697462904

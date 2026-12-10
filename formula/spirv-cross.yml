@@ -1,5 +1,5 @@
 summary: Performing reflection and disassembling SPIR-V
 webpage: https://github.com/KhronosGroup/SPIRV-Cross
 version: 1.4.363.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/spirv-cross-1.4.363.0-android-30-arm64-v8a.release.tar.xz
-bin-sha: bacfeb3457e80ee3b16ebc424ba18f60b6daa8e788c936ee3ba0187f7d088071
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/spirv-cross-1.4.363.0-android-30-arm64-v8a.release.tar.xz
+bin-sha: 925d945f6d5450b17aa163f191967359aeb5093f8cbfda46f9b3e587ff85c512

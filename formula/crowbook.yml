@@ -1,5 +1,5 @@
 summary: A command-line tool to convert books written in Markdown to HTML, LaTeX/PDF and EPUB
 webpage: https://github.com/crowdagger/crowbook
 version: 0.17.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/crowbook-0.17.0-android-30-arm64-v8a.release.tar.xz
-bin-sha: a72ea887afe1ad8d6e5869a55443c468bab6d3247324873d462fd3946b9a7ef8
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/crowbook-0.17.0-android-30-arm64-v8a.release.tar.xz
+bin-sha: 31cfe54523bd256ad0461ae21cf5aac7b4600e149eb32cacfbab6ae7cd5b5493

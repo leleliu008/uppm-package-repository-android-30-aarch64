@@ -1,5 +1,5 @@
 summary: A POSIX-compliant implementation of /bin/sh that aims to be as small as possible
 webpage: http://gondor.apana.org.au/~herbert/dash
 version: 0.5.13.6
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/dash-0.5.13.6-android-30-arm64-v8a.release.tar.xz
-bin-sha: c84d3b9d8bad4a1bd3cab05b53eec67d5dc175f09062ab37fbe24ebac81818b7
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/dash-0.5.13.6-android-30-arm64-v8a.release.tar.xz
+bin-sha: 7acd9b68c97a1eae2b3f65bcca3568cb234f30ece59809079e363614c7b14b07

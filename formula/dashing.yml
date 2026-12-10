@@ -1,5 +1,5 @@
 summary: Generate Dash documentation from HTML files
 webpage: https://github.com/technosophos/dashing
 version: 0.4.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/dashing-0.4.0-android-30-arm64-v8a.release.tar.xz
-bin-sha: 6bc3eae5a41428955c3b160167360faccec71a239c81ed40ffe1c313317bdf24
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/dashing-0.4.0-android-30-arm64-v8a.release.tar.xz
+bin-sha: 2a824951f4df81807d568be4a4a6d5f45e4986a75f6e230b680a73da5520504b

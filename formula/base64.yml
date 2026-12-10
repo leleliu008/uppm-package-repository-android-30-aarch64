@@ -1,5 +1,5 @@
 summary: base64 encoder and decoder
 webpage: https://www.fourmilab.ch/webtools/base64/
 version: 1.5
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/base64-1.5-android-30-arm64-v8a.release.tar.xz
-bin-sha: ed95b9475c655d77ea78c55f4639fe3bf6f59987c8ff07c480c88eacbf0c6e13
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/base64-1.5-android-30-arm64-v8a.release.tar.xz
+bin-sha: 2c7a9526c265e4f967bc5908fdb53fc4947fbe15afa785e25b102d919212e1a9

@@ -1,5 +1,5 @@
 summary: A command-line interface that brings github.com functionality to your terminal
 webpage: https://github.com/cli/cli
-version: 2.106.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/gh-2.106.0-android-30-arm64-v8a.release.tar.xz
-bin-sha: a9ac55eb2cc264d4b23b6bd08fa0216cd9756d5ebc44ff873049246c8657bb90
+version: 2.106.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/gh-2.106.1-android-30-arm64-v8a.release.tar.xz
+bin-sha: 1fef9843036f0f280550e156e7fc3b262e1aece548618203ec9d4c8965ff6315

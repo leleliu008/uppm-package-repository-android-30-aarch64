@@ -1,5 +1,5 @@
 summary: Cartographic Projections Library
 webpage: https://proj.org/
 version: 7.2.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/proj7-7.2.1-android-30-arm64-v8a.release.tar.xz
-bin-sha: 865cec3d53e335a9c328788b14eb5de67d8ae049f80eb08cd86352314fe9cdf3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/proj7-7.2.1-android-30-arm64-v8a.release.tar.xz
+bin-sha: 473ced8a0914d06873400d36edad2d7c8701a185dd3ea350e72be5078d402781

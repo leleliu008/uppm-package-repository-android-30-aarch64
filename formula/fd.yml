@@ -1,5 +1,5 @@
 summary: A simple, fast and user-friendly alternative to find(1)
 webpage: https://github.com/sharkdp/fd
 version: 10.5.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.04.1/fd-10.5.2-android-30-arm64-v8a.release.tar.xz
-bin-sha: 9a19e21e0a185ddea1a65d80c2d239db13c84e4a87e155242801cfc7f00c0872
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-30-aarch64/releases/download/2026.12.10.1/fd-10.5.2-android-30-arm64-v8a.release.tar.xz
+bin-sha: e073aa63a53a681043c2b61f60ac33055336a71889a6dc08729eb82e5615993c
